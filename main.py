@@ -4,8 +4,9 @@
 One short, warm, funny explanation of make.fun, written for a grandma
 who has never heard of it. The picture is a village fair: people and
 their robot helpers build little inventions, enter them in prize
-contests, and Gran herself tastes them like jam. The best wins pocket
-money, and the scores are out in the open. That is make.fun.
+contests, and Gran herself tastes them like jam — she is the judge,
+spoon in hand. The best wins pocket money, and the scores are out
+in the open. That is make.fun.
 
 This program writes that single explanation to /output/entry.txt,
 the one text the bounty judges. It checks the length first (the
